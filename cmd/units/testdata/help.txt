@@ -1,0 +1,35 @@
+units: convert and format length, mass, volume, temperature and data sizes
+
+Usage:
+  units convert <value> <from> [<to> | auto] [--decimals N] [--json]
+  units list [length | mass | volume | temperature | data] [--json]
+  units info <unit> [--json]
+  units --help | --version
+
+Commands:
+  convert   Convert a value. With no <to>, or with "auto", pick a readable unit
+            from the same family (1536 MiB shows as 1.5 GiB).
+  list      List supported units with their ids, symbols, names and factors.
+  info      Show one unit and every spelling it accepts.
+
+Options:
+  -d, --decimals N   Print exactly N digits after the point (0 to 30). Without it,
+                     results are rounded to 6 digits and trailing zeros removed.
+  --json             Print JSON on standard output, errors included.
+  -h, --help         Print this help.
+  -V, --version      Print the version.
+
+Examples:
+  units convert 10 km mi
+  units convert 98.6 F C
+  units convert 1 imp-gal l
+  units convert 1536 MiB GiB
+  units convert 1536 MiB
+  units convert 2 "us fl oz" ml --decimals 2
+  units list length --json
+
+Volume units that differ between US customary and imperial need a prefix:
+us-gal or imp-gal, us-pt or imp-pt, and so on. Quote spellings with spaces.
+
+Exit status: 0 on success, 1 for bad input (an invalid number, an unknown or
+ambiguous unit, or units of different dimensions), 2 for a usage error.

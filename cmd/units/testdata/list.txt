@@ -1,0 +1,57 @@
+length (base unit: m)
+  mm        mm         millimetre            1 mm = 0.001 m
+  cm        cm         centimetre            1 cm = 0.01 m
+  m         m          metre                 1 m = 1 m
+  km        km         kilometre             1 km = 1000 m
+  in        in         inch                  1 in = 0.0254 m
+  ft        ft         foot                  1 ft = 0.3048 m
+  yd        yd         yard                  1 yd = 0.9144 m
+  mi        mi         mile                  1 mi = 1609.344 m
+  nmi       nmi        nautical mile         1 nmi = 1852 m
+
+mass (base unit: kg)
+  mg        mg         milligram             1 mg = 0.000001 kg
+  g         g          gram                  1 g = 0.001 kg
+  kg        kg         kilogram              1 kg = 1 kg
+  t         t          tonne                 1 t = 1000 kg
+  oz        oz         ounce                 1 oz = 0.028349523125 kg
+  lb        lb         pound                 1 lb = 0.45359237 kg
+  st        st         stone                 1 st = 6.35029318 kg
+
+volume (base unit: m3)
+  ml        mL         millilitre            1 ml = 0.000001 m3
+  l         L          litre                 1 l = 0.001 m3
+  m3        m³         cubic metre           1 m3 = 1 m3
+  us-tsp    US tsp     US teaspoon           1 us-tsp = 0.00000492892159375 m3
+  us-tbsp   US tbsp    US tablespoon         1 us-tbsp = 0.00001478676478125 m3
+  us-fl-oz  US fl oz   US fluid ounce        1 us-fl-oz = 0.0000295735295625 m3
+  us-cup    US cup     US cup                1 us-cup = 0.0002365882365 m3
+  us-pt     US pt      US pint               1 us-pt = 0.000473176473 m3
+  us-qt     US qt      US quart              1 us-qt = 0.000946352946 m3
+  us-gal    US gal     US gallon             1 us-gal = 0.003785411784 m3
+  imp-fl-oz imp fl oz  imperial fluid ounce  1 imp-fl-oz = 0.0000284130625 m3
+  imp-cup   imp cup    imperial cup          1 imp-cup = 0.000284130625 m3
+  imp-pt    imp pt     imperial pint         1 imp-pt = 0.00056826125 m3
+  imp-qt    imp qt     imperial quart        1 imp-qt = 0.0011365225 m3
+  imp-gal   imp gal    imperial gallon       1 imp-gal = 0.00454609 m3
+
+temperature (base unit: K)
+  C         °C         degree Celsius        K = C + 273.15
+  F         °F         degree Fahrenheit     K = F × 5/9 + 45967/180
+  K         K          kelvin                1 K = 1 K
+
+data (base unit: bit)
+  bit       bit        bit                   1 bit = 1 bit
+  kbit      kbit       kilobit               1 kbit = 1000 bit
+  Mbit      Mbit       megabit               1 Mbit = 1000000 bit
+  Gbit      Gbit       gigabit               1 Gbit = 1000000000 bit
+  Tbit      Tbit       terabit               1 Tbit = 1000000000000 bit
+  B         B          byte                  1 B = 8 bit
+  kB        kB         kilobyte              1 kB = 8000 bit
+  MB        MB         megabyte              1 MB = 8000000 bit
+  GB        GB         gigabyte              1 GB = 8000000000 bit
+  TB        TB         terabyte              1 TB = 8000000000000 bit
+  KiB       KiB        kibibyte              1 KiB = 8192 bit
+  MiB       MiB        mebibyte              1 MiB = 8388608 bit
+  GiB       GiB        gibibyte              1 GiB = 8589934592 bit
+  TiB       TiB        tebibyte              1 TiB = 8796093022208 bit
